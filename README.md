@@ -50,6 +50,7 @@ cmake -Dproject_name=<your-project-name> -P setup.cmake
 ```
 
 **Description**:
+
 includes google benchmark as dependency and ready-to-use benchmark.cpp.
 
 Note: after configratuion + build you can just F5 in vscode, launch.json file already configured:
@@ -72,6 +73,7 @@ cmake -Dproject_name=<your-library-name> -P setup.cmake
 ```
 
 **Description**:
+
 includes in /include/<libname>
 
 sources in /src. For adding your new .cpp files add them into CMakeLists.txt, in add_library command (GLOB not used, it bad practice for libraries)
@@ -82,13 +84,28 @@ Creates <libname>lib target
 
 CI already has targets cache and sanitizers (ubsan / asan)
 
-### app template
-just copy library template and add into CMakeLists.txt (separate template will be added soon)
+---
 
-```cmake
-add_executable(myexe main.cpp)
-target_link_libraries(myexe PUBLIC template_library)
+### app template
+
+link: [https://github.com/kelbon/template_app](https://github.com/kelbon/template_app)
+
+**Usage**:
+```bash
+# 1. clone repo
+git clone https://github.com/kelbon/template_app
+# 2. setup project
+cd template_app
+cmake -Dproject_name=<your-app-name> -P setup.cmake
 ```
+
+**Description**:
+
+directories, tests adding - same as for library template.
+
+Additionaly provides CLI interface library, main.cpp and program_options.def for describing the program's CLI interface
+
+---
 
 ### HTTP service template
 
