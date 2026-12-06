@@ -109,6 +109,21 @@ Additionaly provides CLI interface library, main.cpp and program_options.def for
 
 ### HTTP service template
 
-Includes HTTP/2 (server/client), SSL, streaming json parser / serializer, code generator API -> C++ code
+link: [https://github.com/kelbon/template_http_service](https://github.com/kelbon/template_http_service)
 
- not yet done, code generator in progress
+**Usage**:
+```bash
+# 1. clone repo
+git clone https://github.com/kelbon/template_http_service
+# 2. setup project
+cd template_http_service
+cmake -Dproject_name=<your-service-name> -P setup.cmake
+```
+
+**Description**:
+
+Includes HTTP/2 (server/client), SSL, streaming json parser / serializer, code generator API -> C++ code
+([BT-YE](https://github.com/kelbon/BT-YE): [hidi](https://github.com/kelbon/hidi) + [svarg](https://github.com/kelbon/svarg))
+
+C++ standard - C++23, OpenAPI, HTTP/2
+
